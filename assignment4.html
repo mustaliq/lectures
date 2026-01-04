@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assesment Four - Admas Fake Navbar</title>
+    <style>
+        * {
+            background: #3DA4DB;
+            margin: 0;
+            padding: 0;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .nav-bar {
+            padding: 10px 15px;
+            box-shadow: 0 .5rem .5rem rgba(0, 0, 0, .2);
+        }
+
+        .nav-div ul li {
+            list-style-type: none;
+        }
+
+        .nav-div ul li {
+            display: inline-block;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+        a {
+            color: white;
+        }
+
+        .nav-bar a:hover {
+            color: yellow;
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+        }
+
+        .nav-bar .nav-div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="nav-div">
+            <div class="logo">
+                <a href="#"><img src="images/admas logo.png" alt="Logo"></a>
+            </div>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            
+        </div>
+    </nav>
+</body>
+</html>
